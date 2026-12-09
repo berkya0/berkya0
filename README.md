@@ -9,7 +9,7 @@
   <a href="mailto:berkaykmr0@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=berkya0&label=Profil+G%C3%B6r%C3%BCnt%C3%BClenme&color=2f81f7&style=for-the-badge" alt="Profile Views" />
+ 
 </p>
 
 ---
