@@ -16,7 +16,7 @@
 
 ### 👨‍💻 Hakkımda
 
-Kırıkkale Üniversitesi **Bilgisayar Mühendisliği** 4. sınıf öğrencisiyim. Ağırlıklı olarak **Java ve Spring Boot** ekosistemi üzerine yoğunlaşarak ölçeklenebilir, güvenli ve sürdürülebilir backend mimarileri tasarlıyorum.
+Kırıkkale Üniversitesi **Bilgisayar Mühendisliği** 4. sınıf öğrencisiyim. Ağırlıklı olarak **Java ve Spring Boot** ekosistemi üzerine yoğunlaşarak ölçeklenebilir, güvenli ve sürdürülebilir backend mimarileri tasarlamaya çalışıyorum.
 
 - 🚀 **Odak Alanlarım:** RESTful API tasarımı, Katmanlı Mimari, JWT tabanlı kimlik doğrulama, veritabanı optimizasyonu ve asenkron veri işleme.
 - 🧪 **Yazılım Kalitesi:** SOLID prensiplerine bağlı kalarak **JUnit 5** ve **Mockito** ile kapsamlı birim testleri yazmaya özen gösteriyorum.
@@ -52,7 +52,7 @@ Kırıkkale Üniversitesi **Bilgisayar Mühendisliği** 4. sınıf öğrencisiyi
   <tr>
     <td width="50%" valign="top">
       <h4 align="left">🤖 <a href="https://github.com/berkya0/Ai-Product-Analyzer">AI Product Analyzer</a></h4>
-      <p>E-ticaret ürün yorumlarını Jsoup/API ile toplayıp Google Gemini (Spring AI) ile duygu analizi yapan ve WordPress REST API üzerinden otomatik yayınlayan full-stack platform.</p>
+      <p>E-ticaret ürün yorumlarını Jsoup/API ile toplayıp Google Gemini (Spring AI) ile detaylı yorum analizi yapan ve WordPress REST API üzerinden otomatik yayınlayan full-stack platform.</p>
       <p>
         <code>Java</code> <code>Spring Boot</code> <code>Spring AI</code> <code>PostgreSQL</code> <code>React</code> <code>Spring Security</code> <code>JUnit 5</code>
       </p>
